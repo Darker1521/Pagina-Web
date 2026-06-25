@@ -1,0 +1,102 @@
+/* --- Configuración de la Barra de Navegación Fija --- */
+.mi-navbar {
+    background-color: rgb(178, 1, 89) !important;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    padding: 10px 0;
+    transition: all 0.3s ease;
+}
+
+.nav-logo {
+    height: 45px;
+    width: auto;
+    object-fit: contain;
+}
+
+/* Espacio superior para que el contenido no se meta bajo la barra */
+.nav-spacer {
+    height: 85px; 
+}
+
+/* Enlaces del Menú */
+.menu-link {
+    font-size: 16px !important;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.85) !important;
+    margin: 0 10px;
+    transition: color 0.2s ease-in-out, transform 0.2s ease;
+    text-transform: uppercase;
+    font-style: normal !important;
+}
+
+.menu-link:hover {
+    color: #000000 !important; /* Tono dorado/amarillo al pasar el mouse */
+    transform: translateY(-2px);
+}
+
+/* Modificación de tus contenedores principales */
+div.contenido {
+    width: 80%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 15px;
+    background-color: rgb(128, 0, 64);
+    color: white;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    scroll-margin-top: 95px;
+}
+
+/* Encabezados internos */
+h2 {
+    text-align: center;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+    padding-bottom: 10px;
+}
+
+h3 {
+    color: #f1cfcfe9;
+    margin-top: 25px;
+    font-size: 22px;
+}
+
+/* Párrafos */
+p {
+    margin: 0 auto;
+    font-size: 17px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* Imágenes generales */
+img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.mora-album {
+    width: 160px; 
+    height: auto; 
+    border-radius: 10%;
+}
+
+/* Galería Flexbox */
+.galeria {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.item {
+    text-align: center;
+}
+
+.item h6 {
+    color: white;
+    margin-top: 8px;
+    font-size: 14px;
+}
